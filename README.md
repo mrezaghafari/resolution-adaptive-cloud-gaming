@@ -1,6 +1,6 @@
 # 🚀 Resolution-Adaptive Streaming Framework for Cloud Gaming
 
-This repository provides an experimental framework for evaluating **resolution-adaptive streaming strategies for cloud gaming**.
+This repository provides an experimental framework for **resolution-adaptive streaming strategies for cloud gaming**.
 
 The framework compares conventional **native-resolution encoding** with **resolution-adaptive encoding** for 4K video games, where the input game content is first encoded at a reduced spatial resolution and subsequently reconstructed to the target resolution using different upscaling techniques.
 
