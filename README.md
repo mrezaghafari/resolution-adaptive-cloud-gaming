@@ -11,6 +11,17 @@ The objective is to investigate the best trade-off between:
 - ⚡ **Encoding/decoding complexity**
 ---
 
+# 🧩 Framework Components
+
+The framework is organized as an end-to-end evaluation pipeline for exploring resolution-adaptive streaming configurations in cloud gaming.
+
+| Component | Description |
+|-----------|-------------|
+| `run_SRExp_anon.sh` | Main execution script that performs the resolution-adaptive streaming experiments, including encoding, decoding, reconstruction, and quality evaluation. |
+| `compute_video_complexity_anon.py` | Computes video content characteristics using spatial and temporal complexity analysis to characterize different game sequences. |
+| `run_lpips_anon.py` | Calculates LPIPS perceptual quality scores between reference and reconstructed video frames. |
+| `rd_ladder_optimizer_anon.py` | Performs rate-distortion optimization over generated encoding candidates and selects the optimal streaming configuration for each game content. |
+
 ## 📌 Overview
 
 The proposed evaluation pipeline consists of the following stages:
@@ -150,20 +161,23 @@ sudo apt install -y \
 ```
 .
 ├── README.md
-├── image/
-│   └── pipeline.png
 │
-├── scripts/
-│   ├── encode.py
-│   ├── decode.py
-│   └── evaluate.py
+├── images/
+│ └── CCA.png
 │
-├── configs/
-│   └── config.yaml
+├── results/
 │
-└── results/
-    └── evaluation_results.csv
-    ├── decode.py
+├── run_SRExp_anon.sh
+│ Main experiment execution script
+│
+├── compute_video_complexity_anon.py
+│ Video complexity analysis module
+│
+├── rd_ladder_optimizer_anon.py
+│ Rate-distortion ladder optimization module
+│
+└── run_lpips_anon.py
+LPIPS perceptual quality evaluation
 ```
 
 ---
