@@ -166,6 +166,7 @@ sudo apt install -y \
 │ └── CCA.png
 │
 ├── results/
+│ └── result.png
 │
 ├── run_SRExp_anon.sh
 │ Main experiment execution script
