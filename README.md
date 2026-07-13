@@ -95,7 +95,7 @@ Supported encoders:
 
 # ⚙️ Requirements
 
-## Hardware
+## 1. Hardware
 
 Recommended configuration:
 
@@ -103,7 +103,7 @@ Recommended configuration:
 - CUDA-enabled NVIDIA driver
 - RTX-series GPU recommended
 
-## Software
+## 2. Software
 
 The framework has been tested with:
 
@@ -133,7 +133,7 @@ The default Ubuntu FFmpeg package generally does **not** provide NVENC support. 
 
 ---
 
-## 1. Install Dependencies
+## Install Dependencies
 
 ```bash
 sudo apt update
