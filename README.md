@@ -45,14 +45,12 @@ The framework supports both **GPU-based hardware encoders** (NVIDIA NVENC) and *
 
 - NVIDIA GPU with NVENC support (for GPU encoding experiments)
 - CUDA-enabled NVIDIA driver
-- Sufficient storage for intermediate YUV files
 
 Recommended:
 
 - NVIDIA RTX series GPU
 - Ubuntu 24.04 LTS
 - CUDA-capable driver
-
 
 ## Software
 
@@ -63,7 +61,7 @@ Tested environment:
 - NVIDIA Driver >= 550
 - CUDA toolkit
 - Python 3.10+
-
+- lpips
 ---
 
 # 2. FFmpeg Installation
