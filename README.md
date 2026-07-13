@@ -53,7 +53,7 @@ The proposed evaluation pipeline consists of the following stages:
 The complete framework workflow is illustrated below:
 
 <p align="center">
-  <img src="./image/concept.pdf" width="850">
+  <img src="./image/CCA.pdf" width="850">
 </p>
 
 ---
